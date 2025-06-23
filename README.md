@@ -30,26 +30,32 @@ In recent years, I've been learning new technologies and languages. These are th
 
 
 > Printed "Hello, World!" in `15 other languesges`.
-
 ## Work & Education <img src="assets/images/Comet.png" width="30">
 
-- <img src="assets/images/School.png" width="25"> **BRAC University**:
-  - **Completing Bachelor of Science Degree in Computer Science and Engineering**
-    - June 28, 2021 (Present)
+<!-- ====== EDUCATION ====== -->
+- <img src="assets/images/School.png" width="25"> **BRAC University**  
+  *BSc in Computer Science & Engineering*  
+  *June 2021 – Present*
 
-- <img src="assets/images/Computer Mouse.png" width="25"> **InnovateX Solutions**:  
-  - **Front-End Developer**  
-    - January 10, 2022 – April 5, 2022  
-  - Built 15+ interactive and responsive web applications using React.js and CSS frameworks, achieving a 95% client satisfaction rate.  
-  - Improved page load speeds by 40% through code optimization and asset minification, resulting in a 20% increase in user retention.  
-  - Conducted A/B testing to refine UI/UX, increasing conversion rates by 18%.
+<!-- ====== PROFESSIONAL EXPERIENCE ====== -->
+- <img src="assets/images/Hot Beverage.png" width="25"> **Competitive Programmer – LeetCode**  
+  *Self-employed · Mar 2022 – Present · Remote*  
+  - Contest rating **1 382** (top ≈ 11 %); best finish **127 / 3 595** (top ≈ 3 %) in a Weekly Contest  
+  - Solved **130 +** challenges in Python 3 & C++; strengths: Dynamic Programming, Divide-and-Conquer, Monotonic Stack, Math, Hash Tables, Binary Search  
+  - Earned back-to-back **“50-Day”** badges (2023 & 2024) with 210 submissions across 40 active days (max streak 4)  
+  - Published 15 in-depth solution write-ups; mentor BRAC University peers in clean, production-ready code  
 
-- <img src="assets/images/Video Game.png" width="25"> **DevSphere Technologies**:  
-  - **Web Developer**  
-    - May 15, 2022 – December 20, 2023  
-  - Designed and deployed 10+ scalable and responsive websites with React and TypeScript, handling over 50,000 daily active users.  
-  - Enhanced API integration and front-end communication, improving efficiency by 30% and reducing server costs by 15%.  
-  - Led the development of Angular-based real-time dashboards, boosting end-user satisfaction by 22%.
+- <img src="assets/images/Computer Mouse.png" width="25"> **Full-stack Developer – Glamour Technologies**  
+  *Freelance · Feb 2024 – Jan 2025 · Remote*  
+  - Integrated real-time inventory & payment flows, cutting manual data-entry errors **25 %**  
+  - Built containerised micro-services on AWS (Node.js + Docker) handling **1 200 +** API calls/day, trimming p95 latency **45 %** while keeping **99 % +** uptime  
+  - Mentored two junior devs via pair programming & code reviews, raising test coverage **58 % → 75 %**
+
+- <img src="assets/images/Video Game.png" width="25"> **Junior Web Developer – Doin Tech**  
+  *Part-time · May 2023 – Jun 2024 · On-site*  
+  - Rolled out a role-based permissions system for 40 + client sites, reducing support tickets **12 %**  
+  - Optimised JS bundles (tree-shaking & code-splitting) to cut payloads **18 %**, improving First Contentful Paint **22 %**  
+  - Standardised UI components with Tailwind CSS, accelerating feature delivery **30 %**
 
 
 ## Github Stats <img src="assets/images/Bar Chart.png" width="30">
