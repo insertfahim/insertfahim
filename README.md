@@ -60,13 +60,38 @@ In recent years, I've been learning new technologies and languages. These are th
 
 ## Github Stats <img src="assets/images/Bar Chart.png" width="30">
 
+<!-- Primary Stats (GitHub README Stats) -->
 <p align="center">
-  <img align="center" height="165" src="https://github-readme-stats.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true" alt="insertfahim's Stats" />
-  <img align="center" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="insertfahim's Top Languages" />
+  <img align="center" height="165" src="https://github-readme-stats.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=3600" alt="Fahim's GitHub Stats" />
+  <img align="center" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact&cache_seconds=3600" alt="Fahim's Top Languages" />
+</p>
+
+<!-- GitHub Streak Stats -->
+<p align="center">
+  <img align="center" height="165" src="https://streak-stats.demolab.com?user=insertfahim&theme=vue-dark&hide_border=true&cache_seconds=3600" alt="Fahim's GitHub Streak" />
+</p>
+
+<!-- Alternative: GitHub Profile Summary Cards (more reliable) -->
+<p align="center">
+  <img align="center" height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=insertfahim&theme=vue&cache_seconds=3600" alt="Fahim's Profile Summary" />
 </p>
 
 <p align="center">
-  <img align="center" height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=insertfahim&theme=vue-dark&hide_border=true" alt="insertfahim's Streak" />
+  <img align="center" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=insertfahim&theme=vue&cache_seconds=3600" alt="Fahim's Stats Summary" />
+  <img align="center" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=insertfahim&theme=vue&cache_seconds=3600" alt="Fahim's Top Languages" />
+</p>
+
+<!-- Backup URLs (uncomment if primary ones fail) -->
+<!--
+<p align="center">
+  <img align="center" height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="Fahim's GitHub Stats" />
+  <img align="center" height="165" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="Fahim's Top Languages" />
+</p>
+-->
+
+<!-- Activity Graph (GitHub Activity Graph) -->
+<p align="center">
+  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=insertfahim&theme=vue&hide_border=true&cache_seconds=3600" alt="Fahim's Activity Graph" />
 </p>
 
 
