@@ -1,129 +1,106 @@
-# As-salamu alaykum <img src="assets/images/Waving Hand Medium-Light Skin Tone.png" width="29px">
+# As-salamu alaykum 👋
 
-I'm Fahim, a passionate full-stack developer and undergrad student with 3 years of professional coding experience.
+I'm **Fahim** — a software and infrastructure engineer who builds scalable distributed systems and applied-LLM platforms.
 
-My journey began with web development, but my curiosity extends to the exciting world of AI, ML, and data science. Recently, I've delved into these fields and am eager to become a master. I also possess intermediate skills in developing cross-platform mobile apps. I’m proficient in Python, Typescript, and Dart, with a keen interest in expanding my language proficiency.
+I own backend architecture end to end, from APIs down to the data layer, for multi-tenant SaaS systems, with a focus on latency, reliability, and cloud efficiency. I care about empirical results, clean systems, and writing code that holds up in production.
 
-Throughout my time coding, I've improved my problem-solving skills through various languages and coding practices. What sets me apart is my unwavering commitment to problem-solving. I thrive on tackling challenges head-on and delivering results, no matter the complexity.
+- 🔭 Currently building AI platform & infrastructure at **base360.ai** (sister company of The Flex, London)
+- 🧠 Interests: distributed systems, SRE, applied LLMs (RAG, agents, evals), and ML research
+- 📄 First-author **IEEE** publication on knowledge distillation & model compression
+- 🌍 Based in Dhaka, Bangladesh — working remotely
+- 📫 Reach me at **faahim06@gmail.com**
 
-In terms of my professional accomplishments, I have worked with several professional teams to ship multiple projects using highly performant web applications that are accessible and scalable.
+---
 
-## Skills <img src="assets/images/Rocket.png" width="30">
+## 🛠️ Tech Stack
 
-In recent years, I've been learning new technologies and languages. These are the ones I've learned so far.
-| **#** | **Language** | **Proficiency** |
-| :------------------------------------------------------------------------------------------------------------: | :----------: | :-------------------------------------------------------------------: |
-|<img src="assets/icons/StackOverflow.svg" width="25">|`CTRL+C & CTRL+V`|<img src="assets/images/Fire.png" alt="Mastery" width="25">|
-|<a href="https://www.python.org/"><img src="assets/icons/Python.svg" width="25"></a> | `Python`|<img src="assets/images/Flexed Biceps Light Skin Tone.png" alt="Advance" width="25"> |
-| <a href="https://en.wikipedia.org/wiki/C_(programming_language)"><img src="assets/icons/C.svg" width="25"></a> | `C` | <img src="assets/images/Nerd Face.png" alt="Intermediate" width="25"> |
-| <a href="https://en.wikipedia.org/wiki/C%2B%2B"><img src="assets/icons/CPP.svg" width="25"></a> | `C++` | <img src="assets/images/Nerd Face.png" alt="Intermediate" width="25"> |
-|<a href="https://www.javascript.com/"><img src="assets/icons/JavaScript.svg" width="25"></a>|`JavaScript` | <img src="assets/images/Flexed Biceps Light Skin Tone.png" alt="Advance" width="25">|
-|<a href="https://tailwindcss.com/"><img src="assets/icons/TailwindCSS.svg" width="25"></a>| `TailwindCSS`| <img src="assets/images/Nerd Face.png" alt="Intermediate" width="25">|
-|<a href="https://reactjs.org/"><img src="assets/icons/React.svg" width="25"></a> | `ReactJS` | <img src="assets/images/Nerd Face.png" alt="Intermediate" width="25">|
-| <a href="https://nextjs.org/"><img src="assets/icons/NextJS.svg" width="25"></a>|`NextJS` | <img src="assets/images/Flexed Biceps Light Skin Tone.png" alt="Advance" width="25">|
-|<a href="https://nodejs.org/"><img src="assets/icons/NodeJS.svg" width="25"></a> | `NodeJS`| <img src="assets/images/Confused Face.png" alt="Beginner" width="25">|
-| <a href="https://expressjs.com/"><img src="assets/icons/ExpressJS.svg" width="25"></a>| `ExpressJS`| <img src="assets/images/Confused Face.png" alt="Beginner" width="25">|
-|<a href="https://www.djangoproject.com/"><img src="assets/icons/Django.svg" width="25"></a>|`Django`|<img src="assets/images/Confused Face.png" alt="Beginner" width="25">|
-|<a href="https://dart.dev/"><img src="assets/icons/Dart-Light.svg" width="25"></a>|`Dart`|<img src="assets/images/Nerd Face.png" alt="Beginner" width="25">|
-|<a href="https://www.swift.org/"><img src="assets/icons/Swift.svg" width="25"></a>|`Swift`|<img src="assets/images/Confused Face.png" alt="Beginner" width="25">|
-|<a href="https://soliditylang.org/"><img src="assets/icons/solidity-svgrepo-com.svg" width="25"></a>|`Solidity`|<img src="assets/images/Confused Face.png" alt="Beginner" width="25">|
+**Languages**
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
 
+**Infrastructure & Systems**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=flat&logo=google&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white)
 
-> Printed "Hello, World!" in `15 other languesges`.
-## Work & Education <img src="assets/images/Comet.png" width="30">
+**Data & Platform**
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
 
-<!-- ====== EDUCATION ====== -->
-- <img src="assets/images/School.png" width="25"> **BRAC University**  
-  *BSc in Computer Science & Engineering*  
-  *June 2021 – Present*
+**AI Systems**
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
-<!-- ====== PROFESSIONAL EXPERIENCE ====== -->
-- <img src="assets/images/Hot Beverage.png" width="25"> **Competitive Programmer – LeetCode**  
-  *Self-employed · Mar 2022 – Present · Remote*  
-  - Contest rating **1 382** (top ≈ 11 %); best finish **127 / 3 595** (top ≈ 3 %) in a Weekly Contest  
-  - Solved **130 +** challenges in Python 3 & C++; strengths: Dynamic Programming, Divide-and-Conquer, Monotonic Stack, Math, Hash Tables, Binary Search  
-  - Earned back-to-back **“50-Day”** badges (2023 & 2024) with 210 submissions across 40 active days (max streak 4)  
-  - Published 15 in-depth solution write-ups; mentor BRAC University peers in clean, production-ready code  
+> RAG · tool-calling · agent orchestration · prompt & context engineering · eval harnesses · guardrails · knowledge distillation
 
-- <img src="assets/images/Computer Mouse.png" width="25"> **Full-stack Developer – Glamour Technologies**  
-  *Freelance · Feb 2024 – Jan 2025 · Remote*  
-  - Integrated real-time inventory & payment flows, cutting manual data-entry errors **25 %**  
-  - Built containerised micro-services on AWS (Node.js + Docker) handling **1 200 +** API calls/day, trimming p95 latency **45 %** while keeping **99 % +** uptime  
-  - Mentored two junior devs via pair programming & code reviews, raising test coverage **58 % → 75 %**
+---
 
-- <img src="assets/images/Video Game.png" width="25"> **Junior Web Developer – Doin Tech**  
-  *Part-time · May 2023 – Jun 2024 · On-site*  
-  - Rolled out a role-based permissions system for 40 + client sites, reducing support tickets **12 %**  
-  - Optimised JS bundles (tree-shaking & code-splitting) to cut payloads **18 %**, improving First Contentful Paint **22 %**  
-  - Standardised UI components with Tailwind CSS, accelerating feature delivery **30 %**
+## 💼 Experience
 
+**Founding Engineer, AI Platform & Infrastructure** — base360.ai · *Sep 2024 – Present*
+- Architect and own 12–15 backend services (TypeScript/FastAPI, Go on latency-critical paths) for a multi-tenant SaaS serving 40K+ users at ~2.4K peak RPS, p99 <210ms, and 99.95% uptime.
+- Led a zero-downtime monolith → event-driven (Kafka, gRPC) migration, moving 60M+ records at full parity while cutting deploy time 35m → 6m and production incidents 64%.
+- Cut P99 latency 940ms → 190ms (4.9×) and cloud spend $24K → $9.5K/month (60%) through query optimization, Redis caching (91% hit), and autoscaling.
+- Shipped a 0→1 LLM agent platform (RAG, tool-use, eval harness), lifting task completion 41% → 87% and cutting inference cost 58%.
 
-## Github Stats <img src="assets/images/Bar Chart.png" width="30">
+**Full-Stack Engineer** — Doin Tech · *Jun 2023 – Feb 2024*
+- Owned checkout, payments, and identity flows for a B2C marketplace serving 250K+ MAU and ~120K monthly transactions at 99.9% crash-free sessions.
+- Cut checkout P99 latency 1.4s → 220ms (6×) and payment-failure rate 9% → 2% via N+1 elimination, read-through caching, and async write pipelines.
 
-<!-- Primary Stats (GitHub README Stats) -->
+---
+
+## 🚀 Featured Projects
+
+**[IntelliMail](https://github.com/insertfahim) — AI Email Client (RAG, Tool-Use)**
+`Next.js` `tRPC` `OpenAI` `PostgreSQL`
+LLM email client with hybrid retrieval (BM25 + embeddings) over 100K+ emails at <300ms p95, structured tool calls for compose/reply/search/scheduling, and confidence-based routing (+31% answer accuracy).
+
+**[Variant Analysis Evo2](https://github.com/insertfahim) — Serverless GPU Inference**
+`FastAPI` `React` `H100 GPU` `Evo2`
+Genomic variant-exploration app over Evo2's 1M+ base-pair context, with serverless H100 inference, batching/cold-start tuning (4.2s → 900ms), and 92% accuracy on a ClinVar slice.
+
+**[ScaleShort](https://github.com/insertfahim) — High-Throughput URL Service**
+`Go` `PostgreSQL` `Redis` `Kubernetes` `Nginx`
+Horizontally scalable URL service sustaining 12K+ RPS with rolling deploys, sub-60ms P95, 99.9% availability, and ~90% cache-hit ratio under k6 load tests.
+
+---
+
+## 📚 Research
+
+**An Efficient Deep Learning Framework for Diabetic Retinopathy Classification using Generative Data Augmentation and Knowledge Distillation** — *IEEE STI 2025 (first author)*
+Distilled an EfficientNet-V2-S + ViT-B/16 ensemble (95.8% accuracy) into MobileNetV2 (108M → 3.5M params, 96.8% smaller), retaining 90% of ensemble accuracy.
+[IEEE Xplore](https://doi.org/10.1109/STI64495.2025.11367503)
+
+---
+
+## 📊 GitHub Stats
+
 <p align="center">
-  <img align="center" height="165" src="https://github-readme-stats.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=3600" alt="Fahim's GitHub Stats" />
-  <img align="center" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact&cache_seconds=3600" alt="Fahim's Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="Fahim's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="Fahim's Top Languages" />
 </p>
 
-<!-- GitHub Streak Stats -->
 <p align="center">
-  <img align="center" height="165" src="https://streak-stats.demolab.com?user=insertfahim&theme=vue-dark&hide_border=true&cache_seconds=3600" alt="Fahim's GitHub Streak" />
+  <img height="165" src="https://streak-stats.demolab.com?user=insertfahim&theme=vue-dark&hide_border=true" alt="Fahim's GitHub Streak" />
 </p>
 
-<!-- Alternative: GitHub Profile Summary Cards (more reliable) -->
-<p align="center">
-  <img align="center" height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=insertfahim&theme=vue&cache_seconds=3600" alt="Fahim's Profile Summary" />
-</p>
+---
 
-<p align="center">
-  <img align="center" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=insertfahim&theme=vue&cache_seconds=3600" alt="Fahim's Stats Summary" />
-  <img align="center" height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=insertfahim&theme=vue&cache_seconds=3600" alt="Fahim's Top Languages" />
-</p>
+## 🤝 Connect
 
-<!-- Backup URLs (uncomment if primary ones fail) -->
-<!--
-<p align="center">
-  <img align="center" height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="Fahim's GitHub Stats" />
-  <img align="center" height="165" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="Fahim's Top Languages" />
-</p>
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://mefahim.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/insertfahim)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=WztCAdgAAAAJ)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:faahim06@gmail.com)
 
-<!-- Activity Graph (GitHub Activity Graph) -->
-<p align="center">
-  <img align="center" src="https://github-readme-activity-graph.vercel.app/graph?username=insertfahim&theme=vue&hide_border=true&cache_seconds=3600" alt="Fahim's Activity Graph" />
-</p>
-
-
-
-## Life Tracker
-
-- <img src="assets/images/Teacup Without Handle.png" width="25"> Tea Drinked: &nbsp; <img src="https://my-github-tracker.vercel.app/tea"/> cups.
-- <img src="assets/images/Scroll.png" width="25"> Lines of Code Written: &nbsp; <img src="https://my-github-tracker.vercel.app/code"/>
-- <img src="assets/images/Lady Beetle.png" width="25"> Squashed Bugs: &nbsp; <img src="https://my-github-tracker.vercel.app/debug"/>
-- <img src="assets/images/Brain.png" width="25"> Thinking Time: &nbsp; <img src="https://my-github-tracker.vercel.app/thinking"/> hours.
-- <img src="assets/images/Eyes.png" width="25"> Total Views: &nbsp; <img src="https://hits.sh/github.com/Tarikul-Islam-Anik.svg?label=%E3%85%A4&color=ffffff&labelColor=ffffff&logo=https%3A%2F%2Foxyzen.me%2F"/>
-- <img src="assets/images/Robot.png" width="25"> Projects Completed: `15`
-- <img src="assets/images/Hourglass Done.png" width="25"> Daily Working Hours: `~ 8 Hours`
-
-## Things I like to do in my free time <img src="assets/images/T-Rex.png" width="30">
-
-- <img src="assets/images/Check Mark Button.png" width="15"> **Coding** <img src="assets/images/Man Technologist Light Skin Tone.png" width="25">
-- <img src="assets/images/Cross Mark.png" width="15"> Music <img src="assets/images/Musical Notes.png" width="25"> `Stopped listening in 2020`
-- <img src="assets/images/Cross Mark.png" width="15"> Gaming <img src="assets/images/Alien Monster.png" width="25"> `Quited in 2021`
-- <img src="assets/images/Cross Mark.png" width="15"> Anime <img src="assets/images/Fish Cake with Swirl.png" width="25"> `Stopped watching in 2021`
-
-<!-- 
-## Loved my work? <img src="assets/images/Heart on Fire.png" width="30">
-
-<img src="assets/images/Star.png" width="25"/>&nbsp;[Give a star to this project](https://github.com/Tarikul-Islam-Anik/tarikul-islam-anik) <br/>
-<img src="assets/images/Folded Hands Light Skin Tone.png" width="25"/>&nbsp;[Follow me on GitHub](https://github.com/Tarikul-Islam-Anik)<br/>
-<img src="assets/images/Globe with Meridians.png" width="25"/>&nbsp;[Checkout my portfolio](https://oxyzen.vercel.app/)<br/>
-<img src="assets/images/Writing Hand Light Skin Tone.png" width="25"/>&nbsp;[Read my blogs](https://oxyzen.vercel.app/blog)<br/>
-<img src="assets/images/Hot Beverage.png" width="25"> [Buy me a coffee](https://ko-fi.com/oxyzen) (Tired of drinking Tea)
-
-> <img src="assets/images/Thinking Face.png" width="25"/> &nbsp; Wondering where to get these animated emojis?
-> [Visit here!](https://github.com/Tarikul-Islam-Anik/Microsoft-Teams-Animated-Emojis) You also should look around my other github repos. Maybe you'll find some cool useful stuff there.
--->
-
-### Thanks for visiting!&nbsp;<img src="assets/images/Partying Face.png" width="25">
+<sub>Thanks for visiting 🎉</sub>
