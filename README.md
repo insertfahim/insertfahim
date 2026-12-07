@@ -68,7 +68,7 @@ Deep-dive projects on the fundamentals behind large-scale systems — each with 
 | [**raft-kv**](https://github.com/insertfahim/raft-kv) | Linearizable, fault-tolerant key-value store on a from-scratch Raft implementation (elections, replication, snapshots, ReadIndex) with partition/crash chaos tests and a linearizability checker | `Go` `TCP RPC` `Prometheus` |
 | [**sentinel-gateway**](https://github.com/insertfahim/sentinel-gateway) | API gateway with distributed rate limiting (token bucket, sliding window, GCRA via atomic Redis Lua), circuit breakers, consistent-hash load balancing | `Go` `Redis` `Grafana` |
 | [**weave**](https://github.com/insertfahim/weave) | Real-time collaborative editor on a from-scratch sequence CRDT, with property-based convergence tests, presence, and offline delta sync · [**live demo**](https://weave-wh19.onrender.com/?room=demo) | `TypeScript` `React` `WebSocket` |
-| [**ledgerline**](https://github.com/insertfahim/ledgerline) | Double-entry payments ledger: idempotency keys, two-phase holds, deadlock-free concurrent transfers, transactional outbox, reconciliation | `Python` `FastAPI` `PostgreSQL` |
+| [**ledgerline**](https://github.com/insertfahim/ledgerline) | Double-entry payments ledger: idempotency keys, two-phase holds, deadlock-free concurrent transfers, transactional outbox, reconciliation · [**live API**](https://ledgerline-wcjx.onrender.com/docs) | `Python` `FastAPI` `PostgreSQL` |
 | [**quiver**](https://github.com/insertfahim/quiver) | Embeddable vector database: from-scratch HNSW, BM25 hybrid search with RRF, WAL + crash recovery, recall-vs-QPS benchmarks · [**live API**](https://quiver-3i48.onrender.com/docs) | `Python` `NumPy` `FastAPI` |
 
 ## 🚀 Applied AI Projects
