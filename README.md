@@ -1,10 +1,10 @@
 # As-salamu alaykum 👋
 
-I'm **Fahim** — a software and infrastructure engineer who builds scalable distributed systems and applied-LLM platforms.
+I'm **Fahim** — Tech Lead for AI Platform & Infrastructure at **base360.ai**. I build scalable distributed systems and applied-LLM platforms, and lead the engineers who ship them.
 
-I own backend architecture end to end, from APIs down to the data layer, for multi-tenant SaaS systems, with a focus on latency, reliability, and cloud efficiency. I care about empirical results, clean systems, and writing code that holds up in production.
+I own backend architecture end to end, from APIs down to the data layer, for multi-tenant SaaS systems, with a focus on latency, reliability, and cloud efficiency. I set technical direction, review designs, and mentor engineers. I care about empirical results, clean systems, and writing code that holds up in production.
 
-- 🔭 Currently building AI platform & infrastructure at **base360.ai** (sister company of The Flex, London)
+- 🔭 Tech Lead, AI Platform & Infrastructure at **base360.ai** (sister company of The Flex, London)
 - 🧠 Interests: distributed systems, SRE, applied LLMs (RAG, agents, evals), and ML research
 - 📄 First-author **IEEE** publication on knowledge distillation & model compression
 - 🌍 Based in Dhaka, Bangladesh — working remotely
@@ -47,7 +47,7 @@ I own backend architecture end to end, from APIs down to the data layer, for mul
 
 ## 💼 Experience
 
-**Founding Engineer, AI Platform & Infrastructure** — base360.ai · *Sep 2024 – Present*
+**Tech Lead, AI Platform & Infrastructure** (joined as Founding Engineer) — base360.ai · *Sep 2024 – Present*
 - Architect and own 12–15 backend services (TypeScript/FastAPI, Go on latency-critical paths) for a multi-tenant SaaS serving 40K+ users at ~2.4K peak RPS, p99 <210ms, and 99.95% uptime.
 - Led a zero-downtime monolith → event-driven (Kafka, gRPC) migration, moving 60M+ records at full parity while cutting deploy time 35m → 6m and production incidents 64%.
 - Cut P99 latency 940ms → 190ms (4.9×) and cloud spend $24K → $9.5K/month (60%) through query optimization, Redis caching (91% hit), and autoscaling.
@@ -59,19 +59,27 @@ I own backend architecture end to end, from APIs down to the data layer, for mul
 
 ---
 
-## 🚀 Featured Projects
+## 🧱 Systems Built From Scratch
 
-**[IntelliMail](https://github.com/insertfahim) — AI Email Client (RAG, Tool-Use)**
+Deep-dive projects on the fundamentals behind large-scale systems — each with a design doc, chaos/property-based tests, and measured benchmarks.
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**raft-kv**](https://github.com/insertfahim/raft-kv) | Linearizable, fault-tolerant key-value store on a from-scratch Raft implementation (elections, replication, snapshots, ReadIndex) with partition/crash chaos tests and a linearizability checker | `Go` `TCP RPC` `Prometheus` |
+| [**sentinel-gateway**](https://github.com/insertfahim/sentinel-gateway) | API gateway with distributed rate limiting (token bucket, sliding window, GCRA via atomic Redis Lua), circuit breakers, consistent-hash load balancing | `Go` `Redis` `Grafana` |
+| [**weave**](https://github.com/insertfahim/weave) | Real-time collaborative editor on a from-scratch sequence CRDT, with property-based convergence tests, presence, and offline delta sync · [**live demo**](https://weave-wh19.onrender.com/?room=demo) | `TypeScript` `React` `WebSocket` |
+| [**ledgerline**](https://github.com/insertfahim/ledgerline) | Double-entry payments ledger: idempotency keys, two-phase holds, deadlock-free concurrent transfers, transactional outbox, reconciliation | `Python` `FastAPI` `PostgreSQL` |
+| [**quiver**](https://github.com/insertfahim/quiver) | Embeddable vector database: from-scratch HNSW, BM25 hybrid search with RRF, WAL + crash recovery, recall-vs-QPS benchmarks · [**live API**](https://quiver-3i48.onrender.com/docs) | `Python` `NumPy` `FastAPI` |
+
+## 🚀 Applied AI Projects
+
+**[IntelliMail](https://github.com/insertfahim/IntelliMail) — AI Email Client (RAG, Tool-Use)**
 `Next.js` `tRPC` `OpenAI` `PostgreSQL`
 LLM email client with hybrid retrieval (BM25 + embeddings) over 100K+ emails at <300ms p95, structured tool calls for compose/reply/search/scheduling, and confidence-based routing (+31% answer accuracy).
 
-**[Variant Analysis Evo2](https://github.com/insertfahim) — Serverless GPU Inference**
+**[Variant Analysis Evo2](https://github.com/insertfahim/variant-analysis-evo2) — Serverless GPU Inference**
 `FastAPI` `React` `H100 GPU` `Evo2`
 Genomic variant-exploration app over Evo2's 1M+ base-pair context, with serverless H100 inference, batching/cold-start tuning (4.2s → 900ms), and 92% accuracy on a ClinVar slice.
-
-**[ScaleShort](https://github.com/insertfahim) — High-Throughput URL Service**
-`Go` `PostgreSQL` `Redis` `Kubernetes` `Nginx`
-Horizontally scalable URL service sustaining 12K+ RPS with rolling deploys, sub-60ms P95, 99.9% availability, and ~90% cache-hit ratio under k6 load tests.
 
 ---
 
@@ -98,7 +106,7 @@ Distilled an EfficientNet-V2-S + ViT-B/16 ensemble (95.8% accuracy) into MobileN
 
 ## 🤝 Connect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://mefahim.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://www.itsfahim.tech/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/insertfahim)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=WztCAdgAAAAJ)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:faahim06@gmail.com)
