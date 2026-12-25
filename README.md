@@ -1,7 +1,6 @@
 <a href="https://doi.org/10.1109/STI69347.2025.11367503">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header/header-narrow-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/header/header-narrow-light.svg">
+    <source media="(max-width: 600px)" srcset="assets/header/header-phone.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/header/header-wide-dark.svg">
     <img src="assets/header/header-wide-light.svg" width="100%" alt="Tasnimul Mohammad Fahim. I lead AI platform engineering at base360.ai, and I research how to make large neural networks small enough to be useful. A field of 108 dots, one per million parameters, with 3.5 still lit after distillation.">
   </picture>
@@ -14,8 +13,7 @@ I work on multi-tenant backends, from the API down to the data layer, and on the
 ## Research
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/figures/distillation-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/figures/distillation-narrow-light.svg">
+  <source media="(max-width: 600px)" srcset="assets/figures/distillation-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/figures/distillation-wide-dark.svg">
   <img src="assets/figures/distillation-wide-light.svg" width="100%" alt="A drawn retinal image, then a 108.1 million parameter ensemble at 95.8% validation accuracy, then a 3.5 million parameter MobileNetV2 at 90.0%. Circle areas are proportional to parameter count.">
 </picture>
