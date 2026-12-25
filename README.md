@@ -1,114 +1,86 @@
-# As-salamu alaykum 👋
+<a href="https://doi.org/10.1109/STI69347.2025.11367503">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header/header-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/header/header-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header/header-wide-dark.svg">
+    <img src="assets/header/header-wide-light.svg" width="100%" alt="Tasnimul Mohammad Fahim. I lead AI platform engineering at base360.ai, and I research how to make large neural networks small enough to be useful. A field of 108 dots, one per million parameters, with 3.5 still lit after distillation.">
+  </picture>
+</a>
 
-I'm **Fahim** — Tech Lead for AI Platform & Infrastructure at **base360.ai**. I build scalable distributed systems and applied-LLM platforms, and lead the engineers who ship them.
+I work on multi-tenant backends, from the API down to the data layer, and on the LLM systems that run on top of them. Outside work I rebuild core infrastructure from scratch, then test it by breaking it.
 
-I own backend architecture end to end, from APIs down to the data layer, for multi-tenant SaaS systems, with a focus on latency, reliability, and cloud efficiency. I set technical direction, review designs, and mentor engineers. I care about empirical results, clean systems, and writing code that holds up in production.
+[Website](https://www.itsfahim.tech/) &nbsp; [Google Scholar](https://scholar.google.com/citations?user=WztCAdgAAAAJ) &nbsp; [LinkedIn](https://linkedin.com/in/insertfahim) &nbsp; [faahim06@gmail.com](mailto:faahim06@gmail.com)
 
-- 🔭 Tech Lead, AI Platform & Infrastructure at **base360.ai** (sister company of The Flex, London)
-- 🧠 Interests: distributed systems, SRE, applied LLMs (RAG, agents, evals), and ML research
-- 📄 First-author **IEEE** publication on knowledge distillation & model compression
-- 🌍 Based in Dhaka, Bangladesh — working remotely
-- 📫 Reach me at **faahim06@gmail.com**
+## Research
 
----
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/figures/distillation-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/figures/distillation-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/figures/distillation-wide-dark.svg">
+  <img src="assets/figures/distillation-wide-light.svg" width="100%" alt="A drawn retinal image, then a 108.1 million parameter ensemble at 95.8% validation accuracy, then a 3.5 million parameter MobileNetV2 at 90.0%. Circle areas are proportional to parameter count.">
+</picture>
 
-## 🛠️ Tech Stack
+**[An Efficient Deep Learning Framework for Diabetic Retinopathy Classification using Generative Data Augmentation and Knowledge Distillation](https://doi.org/10.1109/STI69347.2025.11367503)**<br>
+First author of seven. 2025 IEEE 7th International Conference on Sustainable Technologies for Industry 5.0 (STI), Dhaka.<br>
+[IEEE Xplore](https://ieeexplore.ieee.org/document/11367503) &nbsp; [Full text on ResearchGate](https://www.researchgate.net/publication/400517249_An_Efficient_Deep_Learning_Framework_for_Diabetic_Retinopathy_Classification_using_Generative_Data_Augmentation_and_Knowledge_Distillation)
 
-**Languages**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+Diabetic retinopathy can cause blindness, and a model that grades it is more useful if it can run on modest hardware. We trained an EfficientNetV2-S and ViT-B/16 ensemble that reached 95.8% validation accuracy on APTOS 2019, then distilled it into a MobileNetV2 that reached 90.0% with 96.8% fewer parameters.
 
-**Infrastructure & Systems**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-4285F4?style=flat&logo=google&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white)
+## Systems built from scratch
 
-**Data & Platform**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat&logo=redis&logoColor=white)
+<a href="https://github.com/insertfahim/raft-kv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figures/raft-kv-dark.svg"><img src="assets/figures/raft-kv-light.svg" width="300" align="left" hspace="20" vspace="6" alt="Five servers: a leader copies its log to three followers while a fourth is cut off"></picture></a>
 
-**AI Systems**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+### [raft-kv](https://github.com/insertfahim/raft-kv) in Go
 
-> RAG · tool-calling · agent orchestration · prompt & context engineering · eval harnesses · guardrails · knowledge distillation
+A replicated key-value store on my own Raft implementation, using only the standard library. Tests cut the network and crash servers at random, then check that every result is still linearizable.
 
----
+<br clear="both">
 
-## 💼 Experience
+<a href="https://github.com/insertfahim/quiver"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figures/quiver-dark.svg"><img src="assets/figures/quiver-light.svg" width="300" align="left" hspace="20" vspace="6" alt="A search path descending through three layers of a graph"></picture></a>
 
-**Tech Lead, AI Platform & Infrastructure** (joined as Founding Engineer) — base360.ai · *Sep 2024 – Present*
-- Architect and own 12–15 backend services (TypeScript/FastAPI, Go on latency-critical paths) for a multi-tenant SaaS serving 40K+ users at ~2.4K peak RPS, p99 <210ms, and 99.95% uptime.
-- Led a zero-downtime monolith → event-driven (Kafka, gRPC) migration, moving 60M+ records at full parity while cutting deploy time 35m → 6m and production incidents 64%.
-- Cut P99 latency 940ms → 190ms (4.9×) and cloud spend $24K → $9.5K/month (60%) through query optimization, Redis caching (91% hit), and autoscaling.
-- Shipped a 0→1 LLM agent platform (RAG, tool-use, eval harness), lifting task completion 41% → 87% and cutting inference cost 58%.
+### [quiver](https://github.com/insertfahim/quiver) in Python
 
-**Full-Stack Engineer** — Doin Tech · *Jun 2023 – Feb 2024*
-- Owned checkout, payments, and identity flows for a B2C marketplace serving 250K+ MAU and ~120K monthly transactions at 99.9% crash-free sessions.
-- Cut checkout P99 latency 1.4s → 220ms (6×) and payment-failure rate 9% → 2% via N+1 elimination, read-through caching, and async write pipelines.
+A vector database with its own HNSW index, keyword search and write-ahead log. Tests compare its recall with exact search and kill the process mid-write. [Try the API](https://quiver-3i48.onrender.com/docs)
 
----
+<br clear="both">
 
-## 🧱 Systems Built From Scratch
+<a href="https://github.com/insertfahim/weave"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figures/weave-dark.svg"><img src="assets/figures/weave-light.svg" width="300" align="left" hspace="20" vspace="6" alt="Two sets of threads weaving together into one"></picture></a>
 
-Deep-dive projects on the fundamentals behind large-scale systems — each with a design doc, chaos/property-based tests, and measured benchmarks.
+### [weave](https://github.com/insertfahim/weave) in TypeScript
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**raft-kv**](https://github.com/insertfahim/raft-kv) | Linearizable, fault-tolerant key-value store on a from-scratch Raft implementation (elections, replication, snapshots, ReadIndex) with partition/crash chaos tests and a linearizability checker | `Go` `TCP RPC` `Prometheus` |
-| [**sentinel-gateway**](https://github.com/insertfahim/sentinel-gateway) | API gateway with distributed rate limiting (token bucket, sliding window, GCRA via atomic Redis Lua), circuit breakers, consistent-hash load balancing | `Go` `Redis` `Grafana` |
-| [**weave**](https://github.com/insertfahim/weave) | Real-time collaborative editor on a from-scratch sequence CRDT, with property-based convergence tests, presence, and offline delta sync · [**live demo**](https://weave-wh19.onrender.com/?room=demo) | `TypeScript` `React` `WebSocket` |
-| [**ledgerline**](https://github.com/insertfahim/ledgerline) | Double-entry payments ledger: idempotency keys, two-phase holds, deadlock-free concurrent transfers, transactional outbox, reconciliation · [**live API**](https://ledgerline-wcjx.onrender.com/docs) | `Python` `FastAPI` `PostgreSQL` |
-| [**quiver**](https://github.com/insertfahim/quiver) | Embeddable vector database: from-scratch HNSW, BM25 hybrid search with RRF, WAL + crash recovery, recall-vs-QPS benchmarks · [**live API**](https://quiver-3i48.onrender.com/docs) | `Python` `NumPy` `FastAPI` |
+A collaborative text editor that merges offline edits without conflicts, on a CRDT I wrote from scratch. Property-based tests check that every copy converges. [Try the demo](https://weave-wh19.onrender.com/?room=demo)
 
-## 🚀 Applied AI Projects
+<br clear="both">
 
-**[IntelliMail](https://github.com/insertfahim/IntelliMail) — AI Email Client (RAG, Tool-Use)**
-`Next.js` `tRPC` `OpenAI` `PostgreSQL`
-LLM email client with hybrid retrieval (BM25 + embeddings) over 100K+ emails at <300ms p95, structured tool calls for compose/reply/search/scheduling, and confidence-based routing (+31% answer accuracy).
+<a href="https://github.com/insertfahim/ledgerline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figures/ledgerline-dark.svg"><img src="assets/figures/ledgerline-light.svg" width="300" align="left" hspace="20" vspace="6" alt="Two stacks of different blocks balancing at the same height"></picture></a>
 
-**[Variant Analysis Evo2](https://github.com/insertfahim/variant-analysis-evo2) — Serverless GPU Inference**
-`FastAPI` `React` `H100 GPU` `Evo2`
-Genomic variant-exploration app over Evo2's 1M+ base-pair context, with serverless H100 inference, batching/cold-start tuning (4.2s → 900ms), and 92% accuracy on a ClinVar slice.
+### [ledgerline](https://github.com/insertfahim/ledgerline) in Python
 
----
+A double-entry payments ledger where retries are safe and every entry balances. The rules are enforced in code and again in PostgreSQL. [Try the API](https://ledgerline-wcjx.onrender.com/docs)
 
-## 📚 Research
+<br clear="both">
 
-**An Efficient Deep Learning Framework for Diabetic Retinopathy Classification using Generative Data Augmentation and Knowledge Distillation** — *IEEE STI 2025 (first author)*
-Distilled an EfficientNet-V2-S + ViT-B/16 ensemble (95.8% accuracy) into MobileNetV2 (108M → 3.5M params, 96.8% smaller), retaining 90% of ensemble accuracy.
-[IEEE Xplore](https://doi.org/10.1109/STI64495.2025.11367503)
+<a href="https://github.com/insertfahim/sentinel-gateway"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/figures/sentinel-gateway-dark.svg"><img src="assets/figures/sentinel-gateway-light.svg" width="300" align="left" hspace="20" vspace="6" alt="Uneven traffic passing three gates and leaving evenly spaced"></picture></a>
 
----
+### [sentinel-gateway](https://github.com/insertfahim/sentinel-gateway) in Go
 
-## 📊 GitHub Stats
+An API gateway whose rate limits stay exact across replicas, because each check is one atomic Redis script. The README has benchmarks you can rerun.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" alt="Fahim's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=insertfahim&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="Fahim's Top Languages" />
-</p>
+<br clear="both">
 
-<p align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=insertfahim&theme=vue-dark&hide_border=true" alt="Fahim's GitHub Streak" />
-</p>
 
----
+<sub>The demos run on a free tier, so the first request can take about 50 seconds.</sub>
 
-## 🤝 Connect
+## Applied AI
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://www.itsfahim.tech/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/insertfahim)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=WztCAdgAAAAJ)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:faahim06@gmail.com)
+**[IntelliMail](https://github.com/insertfahim/IntelliMail)** is an email client that searches your inbox with retrieval-augmented generation and helps draft replies.
 
-<sub>Thanks for visiting 🎉</sub>
+**[Variant Analysis Evo2](https://github.com/insertfahim/variant-analysis-evo2)** scores DNA variants with the Evo 2 language model and shows them beside their ClinVar classifications.
+
+## Experience
+
+**base360.ai**, Tech Lead, AI Platform and Infrastructure. I joined as a founding engineer, and now own the backend architecture and lead the engineers who build it.
+
+**Doin Tech**, Full-Stack Engineer. I built checkout, payments and identity for a consumer marketplace.
+
+**Tools I use most:** Python, TypeScript, Go, PostgreSQL, Redis, FastAPI, React, PyTorch, Docker, AWS
